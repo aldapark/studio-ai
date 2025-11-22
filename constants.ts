@@ -1,0 +1,35 @@
+import {
+  Home,
+  CameraIcon,
+  User,
+  GalleryHorizontal,
+  Palette,
+  Wand2,
+  Megaphone,
+  Layers,
+  Ruler,
+  PenTool,
+  Hand,
+  Gem,
+  Box,
+  Shirt,
+  Clapperboard
+} from 'lucide-react';
+
+export const SIDEBAR_ITEMS = [
+  { label: 'Home', icon: Home, active: false },
+  { label: 'AI Creative Fusion', icon: Layers, active: false },
+  { label: 'AI Product Studio', icon: Box, active: false },
+  { label: 'AI Lookbook Studio', icon: Shirt, active: true },
+  { label: 'Wedding Dream AI', icon: Gem, active: false },
+  { label: 'Foto Model', icon: User, active: false },
+  { label: 'Studio Foto AI', icon: CameraIcon, active: false },
+  { label: 'AI Video Composer Pro', icon: Clapperboard, active: false, badge: 'Pro' },
+  { label: 'Magic Editor AI', icon: Wand2, active: false },
+  { label: 'AI Hands-On Studio', icon: Hand, active: false, badge: 'New' },
+  { label: 'AI Architect Studio', icon: Ruler, active: false },
+  { label: 'AI Marketing Ads', icon: Megaphone, active: false },
+  { label: 'Smart Carousel AI', icon: GalleryHorizontal, active: false },
+  { label: 'AI Concept & Render', icon: PenTool, active: false },
+  { label: 'AI Artistry Studio', icon: Palette, active: false },
+];
